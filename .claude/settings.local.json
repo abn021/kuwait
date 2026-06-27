@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__visualize__read_me",
+      "PowerShell(New-Item -ItemType Directory -Path \"C:\\\\xampp\\\\htdocs\\\\kuwait\\\\generative-art\" -Force)",
+      "Bash(gh auth *)",
+      "Bash(gh repo *)"
+    ]
+  }
+}
